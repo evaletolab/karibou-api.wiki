@@ -2,16 +2,16 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
 
 ![payment process](http://g.gravizo.com/g?
   digraph G {
-    aize ="4,4";
+    aize ="8,4";
     create;
     create -> parse [weight=8];
     parse -> execute;
     create -> init [style=dotted];
     create -> cleanup;
-    execute -> { make_string; failure}
+    execute -> failure [label="refund"]
     init -> make_string;
     edge [color=red];
-    create -> failure [style=bold,label="100 times"];
+    create -> failure [style=bold,label="voided"];
     make_string [label="make a string"];
     node [shape=box,style=filled,color=".7 .3 1.0"];
     execute -> compare;
