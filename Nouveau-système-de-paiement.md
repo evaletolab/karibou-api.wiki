@@ -3,15 +3,15 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
 ![payment process](http://g.gravizo.com/g?
   digraph G {
     aize ="4,4";
-    main [shape=box];
-    main -> parse [weight=8];
+    create;
+    create -> parse [weight=8];
     parse -> execute;
-    main -> init [style=dotted];
-    main -> cleanup;
-    execute -> { make_string; printf}
+    create -> init [style=dotted];
+    create -> cleanup;
+    execute -> { make_string; failure}
     init -> make_string;
     edge [color=red];
-    main -> printf [style=bold,label="100 times"];
+    create -> failure [style=bold,label="100 times"];
     make_string [label="make a string"];
     node [shape=box,style=filled,color=".7 .3 1.0"];
     execute -> compare;
