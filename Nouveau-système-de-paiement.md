@@ -1,19 +1,12 @@
-Ce document décrit la liste des besoins à développer concernant le paiement. Le graphique ci-dessous décrit le flow simplifié d'un processus de paiement:
-
+Ce document décrit la liste des besoins à développer concernant le paiement. Le graphique ci-dessous décrit le flow simplifié d'un processus de paiement. Chaque fonctionalité de paiement doit s’insérer dans le processus générique:
 ![payment process](http://g.gravizo.com/g?
   digraph G {
     create;
-    create -> parse [weight=8];
-    parse -> execute;
-    create -> init [style=dotted];
-    create -> cleanup;
-    execute -> failure [label="refund"]
-    init -> make_string;
-    edge [color=red];
-    create -> failure [style=bold,label="voided"];
-    make_string [label="make a string"];
-    node [shape=box,style=filled,color=".7 .3 1.0"];
-    execute -> compare;
+    create -> reserved [weight=8, label="auth"];
+    create -> failure [label="voided",color="red"];
+    reserved -> failure [label="refund",color="red"]
+    reserved -> fulfilled [label="paid"];
+    fulfilled -> failure [label="refund", color="red"];
   }
 )
 # 1. Virement bancaire
@@ -64,7 +57,6 @@ TODO (le flow est a développer, ici c'est une ébauche)
 Pour avoir un vrai marketplace il faut que le transfert d'argent entre le client et toutes les boutiques concernées par une commande soit géré par un ayant droit [selon la loi bancaire de la FINMA]. L'implémentation de cette partie est complexe et nécessite une relation différente avec chaque vendeur.
 * TODO à faire pour fin 2015
 * ceci remet en question le 1. virement bancaire ??
-
 
 
 
