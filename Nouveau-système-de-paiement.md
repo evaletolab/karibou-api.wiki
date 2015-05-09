@@ -2,7 +2,6 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
 
 ![payment process](http://g.gravizo.com/g?
   digraph G {
-    aize ="8,4";
     create;
     create -> parse [weight=8];
     parse -> execute;
