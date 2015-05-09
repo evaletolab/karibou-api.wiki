@@ -3,7 +3,7 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
   digraph G {
     create;
     create -> reserved [weight=8, label="auth"];
-    create -> failure [label="voided",color="red"];
+    create -> failure [label="voided",color="black"];
     reserved -> failure [label="refund",color="red"]
     reserved -> fulfilled [label="paid"];
     fulfilled -> failure [label="refund", color="red"];
