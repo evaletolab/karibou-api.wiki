@@ -13,7 +13,7 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
 Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
 * ce mode de paiement utilise le même flow de paiement qui inclus le refund and partial refund 
 * il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire.
-* [cette fonctionalité semble être incompatible avec marketplace de stripe]
+* *cette fonctionnalité semble être incompatible avec marketplace de stripe*
 
 # 2. Coupon réduction
 Le système de coupon est vaste et comprend beaucoup de variation dans son application.
@@ -57,7 +57,6 @@ TODO (le flow est a développer, ici c'est une ébauche)
 # 5. Gérer le paiement des boutique de manière automatique
 Pour avoir un vrai marketplace il faut que le transfert d'argent entre le client et toutes les boutiques concernées par une commande soit géré par un ayant droit [selon la loi bancaire de la FINMA]. L'implémentation de cette partie est complexe et nécessite une relation différente avec chaque vendeur.
 * TODO à faire pour fin 2015
-* ceci remet en question le 1. virement bancaire ??
-
+* *ceci semble remettre en question le [1. virement bancaire](#1. virement bancaire)*
 
 
