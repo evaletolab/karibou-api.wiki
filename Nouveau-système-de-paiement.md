@@ -10,9 +10,10 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
   }
 )
 # 1. Virement bancaire
-Implémenter une solution de paiement par virement bancaire pour éviter les frais de paiement de 3% pour stripe. 
+Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
 * ce mode de paiement utilise le même flow de paiement qui inclus le refund and partial refund 
 * il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire.
+* [cette fonctionalité semble être incompatible avec marketplace de stripe]
 
 # 2. Coupon réduction
 Le système de coupon est vaste et comprend beaucoup de variation dans son application.
