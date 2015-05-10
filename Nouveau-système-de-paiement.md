@@ -91,4 +91,4 @@ If faut d'abord régler la portée juridique de ce point.
 * *c'est prioritaire, ça peut remettre en question le [1. virement bancaire](#1. virement bancaire)*
 
 # 6. Gérer la commission par boutique
-Notre «business modèle» s'adapte a la réalité économique d'une boutique. La commission de Karibou doit être attaché à la boutique. Pour l'instant cette commission est commune à tout le monde c'est une solution simple et adapter au lancement du projet.
+Notre «business modèle» s'adapte a la réalité économique d'une boutique. La commission de Karibou doit être attaché à celle-ci. Pour l'instant cette commission est commune à tout le monde c'est une solution simple et adapter au lancement du projet.
