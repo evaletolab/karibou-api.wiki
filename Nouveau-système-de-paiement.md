@@ -52,6 +52,8 @@ Le système de coupon est vaste et comprend beaucoup de variation dans son appli
 * un coupon peut être valable N fois pour M personnes! comprendre:
  * une et une seule personne peut utiliser 1..N fois le coupon
  * ou plusieurs personnes peuvent utiliser 1..N fois le coupon
+* **ou un coupon peut être valable N fois** c'est plus simple
+ * c'est à dire que les N première utilisations sont valident, même si c'est le même utilisateur 
 * un coupon a une date de validité, N jours, N semaines, N mois, N années 
 * un coupon peut s'appliquer à tous les produits ou une boutique en particulier
 * un coupon peut être cumulé avec un autre coupon
