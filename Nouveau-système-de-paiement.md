@@ -1,15 +1,18 @@
+
 Ce document décrit la liste des besoins à développer concernant l'extension du système de paiement et de son fonctionnement avec les boutiques. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique de la commande. Chaque changement d'état déclenche un événement propre.  
 ![payment process](http://g.gravizo.com/g?
   digraph G {
+    size="10,10";
     create;
     create -> reserved [weight=8, label="auth"];
     create -> failure [label="voided",color="black"];
     reserved -> failure [label="refund",color="red"]
-    reserved -> fulfilled [label="paid"];
+    reserved -> fulfilled [label="paid"];"{{N|1}|0000}"
     fulfilled -> failure [label="refund", color="red"];
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
 )
+
 # 1. Virement bancaire
 Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
 * il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire. Ou si virement bancaire est mode de paiement suffisant en soi?
@@ -69,3 +72,5 @@ TODO (en ébauche, c'est encore a développer)
 If faut d'abord régler la portée juridique de ce point.
 * *c'est prioritaire, ça peut remettre en question le [1. virement bancaire](#1. virement bancaire)*
 
+# 6. Gérer la commission par boutique
+Notre «business modèle» s'adapte a la réalité économique d'une boutique. La commission de Karibou doit être attaché à la boutique. Pour l'instant cette commission est commune à tout le monde c'est une solution simple et adapter au lancement du projet.
