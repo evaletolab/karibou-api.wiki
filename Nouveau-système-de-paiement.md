@@ -19,37 +19,39 @@ Implémenter une solution de paiement par virement bancaire pour éviter les fra
 Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner un compte en Bitcoin et de l'utiliser comme porte-monnaie pour Karibou. Il pourrait contenir tous les mouvements positif et négatif (remboursements, retours de consigne, paiements) 
 et serait sécurisé. 
 * ou stocker le wallet (chez stripe)?
-* les transactions sont-elles en $$
+* les transactions sont-elles en $ ($ pour stripe, CHF pour coinbase)
 * la fluctuation du cours est-elle trop risquée pour l'utilisateur?
-Ceci implique beaucoup de questions, il faut en discuter avec la communauté BTC à Genève.
+* comment calculer le montant d'une facture en fonction du cours actuel?
+Le bitcoin implique beaucoup de questions, mais son efficacité est indiscutable, il faut peut être en discuter avec la communauté BTC à Genève.
 
 # 2. Coupon réduction
-Le système de coupon est vaste et comprend beaucoup de variation dans son application. Il faudra choisir par quelle partie il faudra commencer.
-* un coupon peut concerner un pourcentage, un montant ou une fonctionnalité
+Le système de coupon est vaste et comprend beaucoup de variation dans son application. Il faudra choisir par quelle partie il faudra commencer. Un panorama des possibilités:
+* un coupon concerne une réduction en pourcentage, un montant ou une fonctionnalité, ex:
  * 10%, 10CHF, ou livraison gratuite
 * un coupon peut être valable N fois pour M personnes! comprendre:
- * une et une seule personne peut utiliser N fois le coupon
- * ou M personnes peuvent utiliser N fois le coupon
+ * une et une seule personne peut utiliser 1..N fois le coupon
+ * ou plusieurs personnes peuvent utiliser 1..N fois le coupon
 * un coupon a une date de validité, N jours, N semaines, N mois, N années 
-* un coupon peut s'appliquer à tous les produits ou une boutique
+* un coupon peut s'appliquer à tous les produits ou une boutique en particulier
 * un coupon peut être cumulé avec un autre coupon
 
 # 3. Tarif livraison flexible
-Le prix de la livraison est variable en fonction de plusieurs critères.
+Le prix de la livraison est variable en fonction de plusieurs critères. Il s'agit pour nous d'assumer une partie du coût de la livraison pour améliorer notre service.
 * A partir d'un montant, nous pouvons offrir une réduction sur la livraison
  * à partir de 145.- elle coûte 5.-
  * à partir de 180.- elle coûte 2.-
+ * la fonction qui permet d'obtenir ces seuils est évidemment lié à notre business modèle.
 
-Nous ne pouvons pas livrer à vélo certaines commune du canton. On pourrait appliquer un système de commande groupée qui mutualiserait la livraison en voiture. L'exemple d'une livraison au Grand-Lancy, le coût de la livraison avec un conducteur dédié est de 50.-. On pourrait mutualiser cette course de la manière suivante:
-* si 10 personnes passe une commande la livraison ne coûterais que 5.-
-* on peut cumuler cette solution avec le principe précédent, à partir de 145.- la livraison est déduite de 50% (si 5.- => 2.5)
+**Aussi,** nous ne pouvons pas livrer à vélo certaines communes du canton. Pour améliorer notre offre, on pourrait appliquer un système de commande groupée qui mutualiserait la livraison en voiture. L'exemple d'une livraison au Grand-Lancy, le coût de la livraison avec un conducteur dédié est de 50.-. On pourrait mutualiser cette course de la manière suivante:
+* si 10 personnes passent une commande la livraison ne coûterais que 5.- [ 50% moins cher ]
+* on peut cumuler cette solution avec le principe premier, à partir de 145.- la livraison est encore diminuée de 50% (**si** 5.- **alors** 2.5)
 
 # 4. Gérer les consignes par boutique
-Dans un souci écologique, nous vous réutiliser un maximum d’emballage. Afin d'éviter un gaspillage nous vous recommandons de nettoyer les bouteilles, sacs et autres emballages et ensuite les mettre dans le sac que vous rendrez au coursier à vélo. Votre sac doit indiquer clairement votre nom/prénom pour être géré par le système. Le flow est décrit de la manière suivante:
+Dans un souci écologique, nous voulons réutiliser un maximum d’emballage. Afin d'éviter un gaspillage nous vous recommandons de nettoyer les bouteilles, sacs et autres emballages et ensuite les remettre dans le sac que vous rendrez au coursier à vélo. **Votre sac doit indiquer clairement votre nom/prénom pour être géré par le système**. Le «processus» est décrit de la manière suivante:
 
-TODO (le flow est a développer, ici c'est une ébauche)
-* une consigne s'applique toujours à un emballage [c'est vrai??]
-* chaque boutique peut créer un emballage consigné, 
+TODO (en ébauche, c'est encore a développer)
+* une consigne s'applique toujours à un emballage [??]
+* chaque boutique peut créer N emballages consignés, 
  * l'emballage est définit par son prix et le nombre en circulation
 * l'emballage est associé à un produit ou (exclusif) une commande 
 * le montant finale de la commande est calculé avec l'ensemble des emballages consignés associés
