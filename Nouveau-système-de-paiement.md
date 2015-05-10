@@ -21,7 +21,7 @@ Implémenter une solution de paiement par virement bancaire pour éviter les fra
 ## 1.1 Utilisation d'un compte bitcoin
 Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner un compte en Bitcoin et de l'utiliser comme porte-monnaie pour Karibou. Il pourrait contenir tous les mouvements positif et négatif (remboursements, retours de consigne, paiements) 
 et serait sécurisé. 
-* ou stocker le wallet (chez stripe)?
+* on ne peut pas stocker ces infos sur notre serveur, ou stocker le wallet? (chez stripe, chez coinbase)?
 * les transactions sont-elles en $ ($ pour stripe, CHF pour coinbase)
 * la fluctuation du cours est-elle trop risquée pour l'utilisateur?
  * depuis [2015 le BTC est stable](http://bitcointicker.co/), et s'il «résiste» à la pression générale, il a de bonne chance d'être sous évalué.
