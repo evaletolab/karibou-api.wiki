@@ -24,8 +24,9 @@ et serait sécurisé.
 * ou stocker le wallet (chez stripe)?
 * les transactions sont-elles en $ ($ pour stripe, CHF pour coinbase)
 * la fluctuation du cours est-elle trop risquée pour l'utilisateur?
+ * depuis [2015 le BTC est stable](http://bitcointicker.co/), et s'il «résiste» à la pression générale, il a de bonne chance d'être sous évalué.
 * comment calculer le montant d'une facture en fonction du cours actuel?
-Le bitcoin implique beaucoup de questions, mais son efficacité est indiscutable, il faut peut être en discuter avec la communauté BTC à Genève.
+Le bitcoin implique beaucoup de questions, mais son efficacité est indiscutable, il faut absolument en parler avec les experts BTC de Genève/Lausanne.
 
 # 2. Coupon réduction
 Le système de coupon est vaste et comprend beaucoup de variation dans son application. Il faudra choisir par quelle partie il faudra commencer. Un panorama des possibilités:
