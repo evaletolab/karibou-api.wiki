@@ -12,6 +12,20 @@ Ce document décrit la liste des besoins à développer concernant l'extension d
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
 )
+```
+Payment
+==============
+order_subtotal
+--------------
+Coupon_1
+Coupon_2
+--------------
+shipping_fees
+account_amount
+tx_fees
+total
+--------------
+```
 
 # 1. Virement bancaire
 Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
