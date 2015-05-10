@@ -17,8 +17,11 @@ Payment
 ==============
 order_subtotal
 --------------
-Coupon_1
-Coupon_2
+coupon_1
+coupon_2
+--------------
+depot_fee_1(+)
+depot_fee_2(-)
 --------------
 shipping_fees
 account_amount
