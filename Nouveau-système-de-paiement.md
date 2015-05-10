@@ -32,7 +32,7 @@ Implémenter une solution de paiement par virement bancaire pour éviter les fra
 * il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire. Ou si virement bancaire est mode de paiement suffisant en soi?
 * *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
 
-## 1.1 Utilisation d'un compte bitcoin
+## 1.1 Utilisation d'un compte bitcoin (A)
 Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner un compte en Bitcoin et de l'utiliser comme porte-monnaie pour Karibou. Il pourrait contenir tous les mouvements positif et négatif (remboursements, retours de consigne, paiements) 
 et serait sécurisé. 
 * on ne peut pas stocker ces infos sur notre serveur, ou stocker le wallet? (chez stripe, chez coinbase)?
@@ -41,6 +41,9 @@ et serait sécurisé.
  * depuis [2015 le BTC est stable](http://bitcointicker.co/), et s'il «résiste» à la pression générale, il a de bonne chance d'être sous évalué.
 * comment calculer le montant d'une facture en fonction du cours actuel?
 Le bitcoin implique beaucoup de questions, mais son efficacité est indiscutable, il faut absolument en parler avec les experts BTC de Genève/Lausanne.
+
+## 1.2 Utilisation d'un compte bitcoin (B)
+Le bitcoin peut être utilisé simplement comme un mode de paiement supplémentaire, il remplacerait dans ce cas les cartes bancaires traditionnelles
 
 # 2. Coupon réduction
 Le système de coupon est vaste et comprend beaucoup de variation dans son application. Il faudra choisir par quelle partie il faudra commencer. Un panorama des possibilités:
