@@ -1,4 +1,4 @@
-Ce document décrit la liste des besoins à développer concernant l'extension du système de paiement et de son fonctionnement avec les boutiques. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique:
+Ce document décrit la liste des besoins à développer concernant l'extension du système de paiement et de son fonctionnement avec les boutiques. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique de la commande. Chaque changement d'état déclenche un événement propre.  
 ![payment process](http://g.gravizo.com/g?
   digraph G {
     create;
@@ -42,7 +42,8 @@ Le prix de la livraison est variable en fonction de plusieurs critères. Il s'ag
  * à partir de 180.- elle coûte 2.-
  * la fonction qui permet d'obtenir ces seuils est évidemment lié à notre business modèle.
 
-**Aussi,** nous ne pouvons pas livrer à vélo certaines communes du canton. Pour améliorer notre offre, on pourrait appliquer un système de commande groupée qui mutualiserait la livraison en voiture. L'exemple d'une livraison au Grand-Lancy, le coût de la livraison avec un conducteur dédié est de 50.-. On pourrait mutualiser cette course de la manière suivante:
+**Aussi,** nous ne pouvons pas livrer à vélo certaines communes du canton. Pour améliorer notre offre, on pourrait appliquer un système de commande groupée qui mutualiserait la livraison en voiture. 
+>L'exemple d'une livraison au Grand-Lancy, le coût de la livraison avec un conducteur est de ~50.-. On pourrait mutualiser cette course de la manière suivante:
 * si 10 personnes passent une commande la livraison ne coûterais que 5.- [ 50% moins cher ]
 * on peut cumuler cette solution avec le principe premier, à partir de 145.- la livraison est encore diminuée de 50% (**si** 5.- **alors** 2.5)
 
@@ -65,8 +66,6 @@ TODO (en ébauche, c'est encore a développer)
   * dans ce cas il faut imprimer des étiquettes , etc...
 
 # 5. Gérer le paiement des boutique de manière automatique
-Pour avoir un vrai marketplace il faut que le transfert d'argent entre le client et toutes les boutiques concernées par une commande soit géré par un ayant droit [selon la loi bancaire de la FINMA]. L'implémentation de cette partie est complexe et nécessite une relation différente avec chaque vendeur.
-* TODO à faire pour fin 2015
-* *ceci semble remettre en question le [1. virement bancaire](#1. virement bancaire)*
-
+If faut d'abord régler la portée juridique de ce point.
+* *c'est prioritaire, ça peut remettre en question le [1. virement bancaire](#1. virement bancaire)*
 
