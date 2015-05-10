@@ -7,7 +7,8 @@ Ce document décrit la liste des besoins à développer concernant l'extension d
     create -> reserved [weight=8, label="auth"];
     create -> failure [label="voided",color="black"];
     reserved -> failure [label="voided",color="black"]
-    reserved -> fulfilled [label="paid"];
+    reserved -> partial [label="auth"];
+    partial -> fulfilled [label="paid"];
     fulfilled -> failure [label="refund", color="red"];
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
