@@ -1,4 +1,4 @@
-Ce document décrit la liste des besoins à développer concernant le paiement. Le graphique ci-dessous décrit le flow simplifié d'un processus de paiement. Chaque fonctionalité de paiement doit s’insérer dans le processus générique:
+Ce document décrit la liste des besoins à développer concernant les modes de paiements. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique:
 ![payment process](http://g.gravizo.com/g?
   digraph G {
     create;
@@ -7,16 +7,24 @@ Ce document décrit la liste des besoins à développer concernant le paiement. 
     reserved -> failure [label="refund",color="red"]
     reserved -> fulfilled [label="paid"];
     fulfilled -> failure [label="refund", color="red"];
+    fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
 )
 # 1. Virement bancaire
 Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
-* ce mode de paiement utilise le même flow de paiement qui inclus le refund and partial refund 
-* il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire.
-* *cette fonctionnalité semble être incompatible avec marketplace de stripe*
+* il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire. Ou si virement bancaire est mode de paiement suffisant en soi?
+* *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
+
+## 1.1 Utilisation d'un compte bitcoin
+Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner un compte en Bitcoin et de l'utiliser comme porte-monnaie pour Karibou. Il pourrait contenir tous les mouvements positif et négatif (remboursements, retours de consigne, paiements) 
+et serait sécurisé. 
+* ou stocker le wallet (chez stripe)?
+* les transactions sont-elles en $$
+* la fluctuation du cours est-elle trop risquée pour l'utilisateur?
+Ceci implique beaucoup de questions, il faut en discuter avec la communauté BTC à Genève.
 
 # 2. Coupon réduction
-Le système de coupon est vaste et comprend beaucoup de variation dans son application.
+Le système de coupon est vaste et comprend beaucoup de variation dans son application. Il faudra choisir par quelle partie il faudra commencer.
 * un coupon peut concerner un pourcentage, un montant ou une fonctionnalité
  * 10%, 10CHF, ou livraison gratuite
 * un coupon peut être valable N fois pour M personnes! comprendre:
