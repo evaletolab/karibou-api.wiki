@@ -33,7 +33,7 @@ total
 
 # 1. Virement bancaire
 Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
-* il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire. Ou si virement bancaire est mode de paiement suffisant en soi?
+* il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire. 
 * *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
 
 ## 1.1 Utilisation d'un compte bitcoin (A)
