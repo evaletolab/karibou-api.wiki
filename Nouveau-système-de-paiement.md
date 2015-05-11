@@ -83,6 +83,8 @@ TODO (en ébauche, c'est encore a développer)
  * l'emballage est définit par son prix et le nombre en circulation
 * l'emballage est associé à un produit ou (exclusif) une commande 
 * le montant finale de la commande est calculé avec l'ensemble des emballages consignés associés
+* dans l'historique du compte client figure l'écriture de la consigne remboursée
+* l'historique du compte client est aussi affiché dans le détail d'une commande en cours
 * lorsqu'un emballage est retourné la consigne est remboursée sur le compte du client
  * ceci implique que le montant disponible sur compte client peut être utilisé lors de la prochaine commande [cf 1. virement bancaire]! 
 * qui est responsable de valider le retour de la consigne?
