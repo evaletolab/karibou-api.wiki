@@ -14,7 +14,7 @@ Ce document décrit la liste des besoins à développer concernant l'extension d
   }
 )
 ```
-Payment
+Payment data
 ==============
 order_subtotal
 --------------
