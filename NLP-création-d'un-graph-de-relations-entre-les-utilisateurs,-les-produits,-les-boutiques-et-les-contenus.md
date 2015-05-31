@@ -10,7 +10,7 @@ Le scope des données concerne:
  * login, likes, commandes, produits vues|commandés, etc, commentaires, ... 
 
 ## quelques use case de réflexion pour nous aider à dessiner un premier modèle du graph
-On utilisera ic un pseudo NLP traduit en SPARQL  
+On utilisera ici un pseudo NLP traduit en SPARQL  
 * la liste des produits commandés d'un utilisateurs
 ```SPARQL
   user:1234567 :order/:product ?products.
