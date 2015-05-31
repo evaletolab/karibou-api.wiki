@@ -1,7 +1,11 @@
 # La connaissance crée la qualité 
 L'objet de ce document est de pouvoir déterminer l'étendu des entités et relations que l'on peut trouver à partir des données à disposition dans karibou. Ces entités et relations doivent nous aider à améliorer la qualité du projet par inférence d'informations supplémentaires. 
 
-Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles.
+## Pourquoi ne pas directement implémenter les fonctions de statistique comme un service?
+Le service, la fonction de statistique est une manière rapide et efficace de questionner la base de données. Le problème de cette méthode c'est son manque de liberté. A part faire son travail aucune information supplémentaire n'est disponible.
+
+## La solution avec le graph de donnée, 
+Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles. C'est l''idée principale du couplage dynamique avec un graph de relation.
 
 Le scope des données concerne:
 * le contenu d'un produit et son activité dans le temps
