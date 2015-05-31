@@ -53,7 +53,7 @@ On utilisera ici un pseudo NLP traduit en SPARQL
  * combien de temps consommer ?
  * combien de mémoire consommer ?
 
-# Ressources
+# Plus de ressources
 * http://magnode.org/
 * meta data d'un texte http://new.opencalais.com/
 * convert JS Object to RDF https://github.com/webr3/js3
