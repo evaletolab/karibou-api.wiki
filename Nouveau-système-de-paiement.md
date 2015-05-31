@@ -63,7 +63,8 @@ Le système de coupon est vaste et comprend beaucoup de variation dans son appli
 * un coupon peut être cumulé avec un autre coupon
 
 # 3. Tarif livraison flexible
-Le prix de la livraison est variable en fonction de plusieurs critères. Il s'agit pour nous d'assumer une partie du coût de la livraison pour améliorer notre service. [#17](../issues/17)
+Le prix de la livraison est variable en fonction de plusieurs critères. Il s'agit pour nous d'assumer une partie du coût de la livraison pour améliorer notre service. 
+* code [#17](../issues/17)
 * A partir d'un montant, nous pouvons offrir une réduction sur la livraison
  * à partir de 145.- elle coûte 5.-
  * à partir de 180.- elle coûte 2.-
@@ -109,4 +110,4 @@ la solution la plus simple est la suivante:
 
 # 6. Gérer la commission par boutique
 Notre «business modèle» s'adapte a la réalité économique d'une boutique. Le % de commission pour Karibou doit aussi être attaché à celle-ci. Pour l'instant ce % de commission est commun à tous le monde, c'est une solution simple et adaptée au démarrage du projet.
-* [#18](../issues/18)
+* code [#18](../issues/18)
