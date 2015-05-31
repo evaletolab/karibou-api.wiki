@@ -21,23 +21,21 @@ On utilisera ic un pseudo NLP traduit en SPARQL
 ```
 * la liste des produits les plus commandés et les plus vues
 ```SPARQL
-  [] :order/:product ?products.
-  ?products :ordered ?nbCount;
-            :views ?nbViews.
+  [] :order/:product ?items.
+  ?items :sku/:views ?nbViews.
 ```
 * la liste des produits spécifiques à un utilisateur vs. toutes les instances.
 * la liste des produits les **[plus|moins]** vues sur l'ensemble des données, ou un sous ensemble définit par des users
  * groupé par date (semaine,mois,année)
  * groupé par utilisateur
-
 * la liste des produits voisins à un produit (comment déterminer la proximité?)
 
 
 * TODO
 ```SPARQL
-  ?users :order/:product ?statement.
-    ?statement :in/:childOf term:SL-0173 #Mitochondrion ; 
-               :withEvidence/:fromXref/:notIn :HPA,:DKFZ-GFP
+  ?users :order/:product ?item.
+    ?item :childOf category:Lait; 
+          :withDetails/:notIn :BIO,:Local
 ```
 
 # Workflow, 
