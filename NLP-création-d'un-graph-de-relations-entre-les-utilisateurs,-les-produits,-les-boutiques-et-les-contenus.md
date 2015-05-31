@@ -9,17 +9,24 @@ Le scope des données concerne:
 * l'activité des utilisateurs 
  * login, likes, commandes, produits vues|commandés, etc, commentaires, ... 
 
-# quelques use case de reflexion,
+# quelques use case de reflexion pour nous aider un premier modèle du graph 
 On utilisera ic un pseudo NLP traduit en SPARQL  
-> la liste des produits commandés d'un utilisateurs
+* la liste des produits commandés d'un utilisateurs
 ```SPARQL
   user:1234567 :order/:product ?products.
 ```
-> la liste des produits commandés de tous les utilisateurs
+* la liste des produits commandés pour tous les utilisateurs
 ```SPARQL
   ?users :order/:product ?products.
 ```
-> TODO
+* la liste des produits les plus commandés et les plus vues
+```SPARQL
+  [] :order/:product ?products.
+  ?products :ordered ?nbCount;
+            :views ?nbViews.
+```
+
+* TODO
 ```SPARQL
   ?users :order/:product ?statement.
     ?statement :in/:childOf term:SL-0173 #Mitochondrion ; 
@@ -28,9 +35,9 @@ On utilisera ic un pseudo NLP traduit en SPARQL
 
 # Workflow, 
 1. générer des triplets RDF avec le contenu de la database, on utilisera
- * @antoniogarrote/rdfstore-js
+ * [@antoniogarrote/rdfstore-js](https://github.com/antoniogarrote/rdfstore-js)
  * http://socket.io/
- * @rorymadden/angular-login
+ * [@rorymadden/angular-login](https://github.com/rorymadden/angular-login)
 
 3. loader les triplets,
 4. questionner les triplets en SPARQL
