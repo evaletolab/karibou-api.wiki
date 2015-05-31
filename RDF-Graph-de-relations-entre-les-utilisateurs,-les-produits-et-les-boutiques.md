@@ -1,15 +1,15 @@
-# La connaissance crée la qualité 
+# La connaissance améliore la qualité 
 L'objet de ce document est de pouvoir déterminer un graph complémentaire à notre database [mongodb](http://www.mongodb.org/). Ce graph doit avoir la qualité que [mongodb](http://www.mongodb.org/) n'a pas, c'est à dire parcourir les chemins créés par les données et inférer des nouvelles propositions d'informations. Ces nouvelles propositions d'informations doivent nous aider à améliorer la qualité. Une meilleure connaissance du contenu peut:
 * simplifier l'expérience utilisateur,
 * améliorer la qualité d'une boutique,
 * améliorer la description d'un produit,
 * aider le commerçant à choisir le meilleur prix pour un produit.
 
-## Pourquoi ne pas directement implémenter des fonctions de statistique dans un service?
+## Pourquoi ne pas directement implémenter des fonctions de statistiques dans un service?
 Le service et les fonctions de statistique sont une manière rapide et efficace de questionner la base de données. Le problème de cette méthode c'est son manque de liberté. A part faire un travail spécifique aucune information supplémentaire n'est disponible. Le graph a cette particularité de pouvoir aborder les données depuis n'importe quel chemin avec un langage simple ([SPARQL toturial](http://sparql-playground.isb-sib.ch/)). Alors que mongodb est limité au document et sa structure.
 
 ## La solution avec le graph de donnée, 
-Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles. C'est l'idée principale du couplage dynamique avec un graph.
+Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles. C'est l'idée principale du couplage dynamique entre mongodb et un graph.
 
 Le scope des données concerne:
 * le graph est complémentaire avec un minimum de redondance avec notre base mongodb,
