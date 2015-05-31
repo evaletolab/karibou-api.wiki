@@ -13,6 +13,8 @@ Ce document décrit la liste des besoins à développer concernant l'extension d
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
 )
+
+Un aperçu des données de paiement 
 ```
 Payment data
 ==============
@@ -62,7 +64,7 @@ Le système de coupon est vaste et comprend beaucoup de variation dans son appli
 * un coupon peut s'appliquer à tous les produits ou une boutique en particulier
 * un coupon peut être cumulé avec un autre coupon
 
-# 3. Tarif livraison flexible
+# 3. Tarif livraison flexible [DONE]
 Le prix de la livraison est variable en fonction de plusieurs critères. Il s'agit pour nous d'assumer une partie du coût de la livraison pour améliorer notre service. 
 * code [#17](../issues/17)
 * A partir d'un montant, nous pouvons offrir une réduction sur la livraison
@@ -108,6 +110,6 @@ la solution la plus simple est la suivante:
 
 ![transfert historic](http://www.ucarecdn.com/a522db49-22de-47c2-9754-fc66e8bfe491/-/resize/600/transfertstripe.png)
 
-# 6. Gérer la commission par boutique
+# 6. Gérer la commission par boutique [DONE]
 Notre «business modèle» s'adapte a la réalité économique d'une boutique. Le % de commission pour Karibou doit aussi être attaché à celle-ci. Pour l'instant ce % de commission est commun à tous le monde, c'est une solution simple et adaptée au démarrage du projet.
 * code [#18](../issues/18)
