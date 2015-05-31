@@ -1,4 +1,4 @@
-# La connaissance créée la qualité 
+# La connaissance crée la qualité 
 L'objet de ce document est de pouvoir déterminer l'étendu des entités et relations que l'on peut trouver à partir des données à disposition dans karibou. Ces entités et relations doivent nous aider à améliorer la qualité du projet en inférant de la connaissance. 
 
 Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles.
