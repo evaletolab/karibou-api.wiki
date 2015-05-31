@@ -1,12 +1,12 @@
 # La connaissance crée la qualité 
-L'objet de ce document est de pouvoir déterminer un graph complémentaire à la database mongodb. Ce graph doit avoir la qualité que mongodb n'a pas, c'est à dire parcourir les chemins créés par les données et inférer des nouvelles propositions d'information. Ces nouvelles propositions d'information doivent nous aider à améliorer la qualité. Une meilleure connaissance du contenu peut:
+L'objet de ce document est de pouvoir déterminer un graph complémentaire à notre database [mongodb](http://www.mongodb.org/). Ce graph doit avoir la qualité que [mongodb](http://www.mongodb.org/) n'a pas, c'est à dire parcourir les chemins créés par les données et inférer des nouvelles propositions d'informations. Ces nouvelles propositions d'informations doivent nous aider à améliorer la qualité. Une meilleure connaissance du contenu peut:
 * simplifier l'expérience utilisateur,
 * améliorer la qualité d'une boutique,
 * améliorer la description d'un produit,
 * aider le commerçant à choisir le meilleur prix pour un produit.
 
 ## Pourquoi ne pas directement implémenter des fonctions de statistique dans un service?
-Le service et les fonctions de statistique est une manière rapide et efficace de questionner la base de données. Le problème de cette méthode c'est son manque de liberté. A part faire son travail aucune information supplémentaire n'est disponible. Le graph a cette particularité de pouvoir aborder les données depuis n'importe quel chemin avec un langage simple (SPARQL). Alors que mongodb est limité au document et sa structure.
+Le service et les fonctions de statistique sont une manière rapide et efficace de questionner la base de données. Le problème de cette méthode c'est son manque de liberté. A part faire un travail spécifique aucune information supplémentaire n'est disponible. Le graph a cette particularité de pouvoir aborder les données depuis n'importe quel chemin avec un langage simple ([SPARQL toturial](http://sparql-playground.isb-sib.ch/)). Alors que mongodb est limité au document et sa structure.
 
 ## La solution avec le graph de donnée, 
 Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles. C'est l'idée principale du couplage dynamique avec un graph.
