@@ -17,6 +17,7 @@ Le scope des données concerne:
 * le contenu d'une boutique et son activité dans le temps,
 * l'activité des utilisateurs
  * login, likes, commandes, produits vues|commandés, etc, commentaires, ... 
+ * déterminer un Karma par utilisateur (nb orders, nb comments validated by others, nb likes, etc.)
 
 ## quelques use cases de réflexion pour nous aider à dessiner un premier modèle du graph
 On utilisera ici un pseudo NLP traduit en SPARQL  
