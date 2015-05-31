@@ -1,4 +1,8 @@
 # Objectif
-Pour l'instant nous utilisons le système de session par cookie. Ce système a quelques limite avec une application indépendante de son API. C'est que le cookie, pour être accepter, doit provenir du même domaine ou sous-domaine. Lorsqu'on souhaite avoir deux applications différentes qui utilisent la même API, on atteint la limite du cookie.
+Pour l'instant nous utilisons le système de session par cookie. Ce système a quelques limite avec une application indépendante de son API. C'est que le cookie, pour être accepté avec un appel AJAX, doit être du même domaine ou sous-domaine que la source (la page principale). Lorsqu'on souhaite avoir deux applications différentes qui utilisent la même API, on atteint la limite du cookie, exemple:
+* Page(1) karibou.ch  => API api.karibou.ch
+* Page(2) test.karibou.ch => API api.test.karibou.ch
+
+>Avec cet exemple, le cookie créer par Page(1) peut ne pas être accepté par Page(2) [les mesures de sécurités sont différentes selon le navigateur].
 
 * [voir l'issue #20](../issues/20)
