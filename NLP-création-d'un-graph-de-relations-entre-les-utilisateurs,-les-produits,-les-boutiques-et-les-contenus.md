@@ -9,7 +9,7 @@ Le scope des données concerne:
 * l'activité des utilisateurs 
  * login, likes, commandes, produits vues|commandés, etc, commentaires, ... 
 
-# quelques use case de reflexion pour nous aider un premier modèle du graph 
+## quelques use case de réflexion pour nous aider à dessiner un premier modèle du graph
 On utilisera ic un pseudo NLP traduit en SPARQL  
 * la liste des produits commandés d'un utilisateurs
 ```SPARQL
@@ -25,6 +25,13 @@ On utilisera ic un pseudo NLP traduit en SPARQL
   ?products :ordered ?nbCount;
             :views ?nbViews.
 ```
+* la liste des produits spécifiques à un utilisateur vs. toutes les instances.
+* la liste des produits les **[plus|moins]** vues sur l'ensemble des données, ou un sous ensemble définit par des users
+ * groupé par date (semaine,mois,année)
+ * groupé par utilisateur
+
+* la liste des produits voisins à un produit (comment déterminer la proximité?)
+
 
 * TODO
 ```SPARQL
