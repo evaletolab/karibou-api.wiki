@@ -12,7 +12,7 @@ Le service et les fonctions de statistique sont une manière rapide et efficace 
 Pour l'instant chaque objet de la base (commande, utilisateur, produit, boutique, etc.) à une réalité figée, comme une photo. Il est nécessaire de faire émerger un mouvement, une dynamique entre toutes ces entités sans pour autant prédéterminer les scénarios possibles. C'est l'idée principale du couplage dynamique avec un graph.
 
 Le scope des données concerne:
-* le graph est complémentaire, la redondance est minimale,
+* le graph est complémentaire avec un minimum de redondance avec notre base mongodb,
 * le contenu d'un produit et son activité dans le temps,
 * le contenu d'une boutique et son activité dans le temps,
 * l'activité des utilisateurs
