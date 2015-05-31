@@ -105,6 +105,8 @@ la solution la plus simple est la suivante:
 * implémenter l'historique des transfert dans le compte de la boutique
 * sécuriser par chiffrage le contenu de chaque compte commerçant 
 
+![transfert historic](http://www.ucarecdn.com/a522db49-22de-47c2-9754-fc66e8bfe491/-/resize/600/transfertstripe.png)
+
 # 6. Gérer la commission par boutique
 Notre «business modèle» s'adapte a la réalité économique d'une boutique. Le % de commission pour Karibou doit aussi être attaché à celle-ci. Pour l'instant ce % de commission est commun à tous le monde, c'est une solution simple et adaptée au démarrage du projet.
 * [#18](../issues/18)
