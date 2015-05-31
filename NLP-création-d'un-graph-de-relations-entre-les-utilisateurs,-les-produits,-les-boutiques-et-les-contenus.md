@@ -17,15 +17,15 @@ Le scope des données concerne:
 On utilisera ici un pseudo NLP traduit en SPARQL  
 * la liste des produits commandés d'un utilisateurs
 ```SPARQL
-  user:1234567 :order/:product ?products.
+  user:1234567 :order/:items/:sku ?products.
 ```
 * la liste des produits commandés pour tous les utilisateurs
 ```SPARQL
-  ?users :order/:product ?products.
+  ?users :order/:items/:sku ?products.
 ```
 * la liste des produits les plus commandés et les plus vues
 ```SPARQL
-  [] :order/:product ?items.
+  [] :order/:items ?items.
   ?items :sku/:views ?nbViews.
 ```
 * la liste des produits spécifiques à un utilisateur vs. toutes les instances.
@@ -37,7 +37,7 @@ On utilisera ici un pseudo NLP traduit en SPARQL
 
 * TODO
 ```SPARQL
-  ?users :order/:product ?item.
+  ?users :order/:items ?item.
     ?item :childOf category:Lait; 
           :withDetails/:notIn :BIO,:Local
 ```
