@@ -34,14 +34,14 @@ total
 ```
 
 # 1. Virement bancaire
-Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% pour stripe. 
-* il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire. 
+Implémenter une solution de paiement par virement bancaire pour éviter les frais de transaction de 3% de stripe. 
+* il faut déterminer si ce mode de paiement est exclusif, c'est à dire, si le paiement par provisionnement peut être complété par un paiement par carte bancaire.
+ * oui il le doit! 
 * *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
 
 ## 1.1 Utilisation d'un compte bitcoin (A)
-Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner un compte en Bitcoin et de l'utiliser comme porte-monnaie pour Karibou. Il pourrait contenir tous les mouvements positif et négatif (remboursements, retours de consigne, paiements) 
-et serait sécurisé. 
-* on ne peut pas stocker ces infos sur notre serveur, ou stocker le wallet? (chez stripe, chez coinbase)?
+Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner le compte client en CHF par une transaction en BTC. 
+* avec la conversion en directe en CHF, il n'y a pas la question du wallet à stocker.
 * les transactions sont-elles en $ ($ pour stripe, CHF pour coinbase)
 * la fluctuation du cours est-elle trop risquée pour l'utilisateur?
  * depuis [2015 le BTC est stable](http://bitcointicker.co/), et s'il «résiste» à la pression générale, il a de bonne chance d'être sous évalué.
