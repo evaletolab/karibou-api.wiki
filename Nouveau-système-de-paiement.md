@@ -39,6 +39,8 @@ Implémenter une solution de paiement par virement bancaire pour éviter les fra
  * oui il le doit! 
 * *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
 
+[Tous les détails ici](../Utilisation-du-compte-client-(virement-bancaire))
+
 ## 1.1 Utilisation d'un compte bitcoin (A)
 Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner le compte client en CHF par une transaction en BTC. 
 * avec la conversion en directe en CHF, il n'y a pas la question du wallet à stocker.
