@@ -29,3 +29,14 @@ debit:[{
 
 Dans la commande, on ajoute aux données de paiement le champ ```account_amount```
 
+## L'implémentation du flow de paiement
+La fonction qui calcul le prix final de la commande:
+> order.getTotalPrice() 
+Elle doit prendre en compte:
+* le montant de chaque article
+* le montant de la livraison
+* le montant du gateway fees
+* **la valeur utilisé dans le compte client**
+* **la valeur des code promo/cadeau
+Cette fonction ne peut plus être synchrone, il va falloir modifier toutes les dépendances
+
