@@ -26,3 +26,6 @@ debit:[{
   oid
 }]
 ```
+
+Dans la commande, on ajoute aux données de paiement le champ ```account_amount```
+
