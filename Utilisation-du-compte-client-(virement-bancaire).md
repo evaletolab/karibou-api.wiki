@@ -57,13 +57,16 @@ Le format de la facture est modifié
 * Montant total 91.15 CHF
 *
 
-(1) il vous reste encore 123.45 CHF sur votre compte privé, vous pouvez alimenter votre compte avec un nouveau virement bancaire
-(2) les frais de transaction sont diminué mais existe encore cliqué ici pour voir pourquoi
+(1) il vous reste encore 123.45 CHF sur votre compte privé, 
+    vous pouvez alimenter votre compte avec un nouveau virement bancaire
+(2) les frais de transaction sont diminué mais existe encore cliqué ici 
+    pour voir pourquoi
 ```
 
+>Nous avons décidé d'utiliser la transaction visa/mastercard (donc impliquant les frais de transaction) devait exister même si tout était payé par virement bancaire, parce que:
+* le montant de la facture est provisoire jusqu'à la livraison, le montant final peut être supérieur la valeur prévue initialement (visa/mc nous permet de gérer ça)
+* le fait d'enregistrer une carte est une garantie pour nous, et le client
+* lors du paiement il n'y a peut être pas assez d'argent sur le compte client, la carte de crédit paiera la différence et on garanti que le solde n'est jamais négatif
+* le fait d'utiliser visa/mastercard dans tous les cas nous permet d'ajouter d'autres système comme les bitcoin, les giftcards, les coupons,  qui n'ont pas la possibilité de fonctionner en 2-steps paiement (1 authorization, 2-capture)
+* les frais sont minimum 0.30 + 2.9% du delta, on peut dire qu'avec 0.60 CHF on couvre tjrs les frais
 
-le montant de la facture est provisoire jusqu'à la livraison
-j'ai décidé (à valider avec vous!!) que les frais de transaction existait même si tout était payé par virement bancaire, parce que:
-le fait d'enregistrer une carte est une sécurité pour nous, seul un vrai client peut le faire
-lors du paiement il n'y a peut être pas assez d'argent sur le compte client, la carte de crédit paiera la différence et on garanti que le solde n'est jamais négatif
-les frais sont minimum 0.30 + 2.9% du delta, on peut dire qu'avec 0.60 CHF on couvre tjrs les frais
