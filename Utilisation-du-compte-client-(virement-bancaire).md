@@ -1,6 +1,6 @@
 # Virement bancaire
 Première motivation; Implémenter une solution de compte client avec le paiement par virement bancaire pour éviter les frais de transaction de 3% de stripe. 
-Autre motivation; Le compte commercial est aussi important pour des raisons juridiques évidentes.
+Autre motivation; Le compte commercial pour la boutique est aussi important pour des raisons juridiques évidentes (le commerçant doit pouvoir en tout temps connaître l'état de son compte commercial ainsi que les derniers transferts sur compte bancaire). 
 * le provisionnement peut être effectué par virement bancaire et BTC
 * les montant du compte commercial sont toujours en CHF
 * lors du paiement d'une commande, le provisionnement est couplé par la carte bancaire. Ceci dans le but:
