@@ -63,8 +63,8 @@ Le format de la facture est modifié
     pour voir pourquoi
 ```
 
->Nous avons décidé d'utiliser la transaction visa/mastercard (donc impliquant les frais de transaction) devait exister même si tout était payé par virement bancaire, parce que:
-* le montant de la facture est provisoire jusqu'à la livraison, le montant final peut être supérieur la valeur prévue initialement (visa/mc nous permet de gérer ça)
+>Nous avons décidé d'utiliser la transaction visa/mastercard (donc impliquant les frais de transaction)  même si tout était payé par virement bancaire, parce que:
+* le montant de la facture est provisoire jusqu'à la livraison, le montant final peut être supérieur la valeur prévue initialement (visa/mc nous permet de garantir ce paiement)
 * le fait d'enregistrer une carte est une garantie pour nous, et le client
 * lors du paiement il n'y a peut être pas assez d'argent sur le compte client, la carte de crédit paiera la différence et on garanti que le solde n'est jamais négatif
 * le fait d'utiliser visa/mastercard dans tous les cas nous permet d'ajouter d'autres système comme les bitcoin, les giftcards, les coupons,  qui n'ont pas la possibilité de fonctionner en 2-steps paiement (1 authorization, 2-capture)
