@@ -6,7 +6,7 @@ Autre motivation; Le compte commercial est aussi important pour des raisons juri
 * lors du paiement d'une commande, le provisionnement est couplé par la carte bancaire. Ceci dans le but:
  * assurer une sécurité dans le compte client
  * assurer qu'il y est assez d'argent pour le two-step-payment
-* *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
+* Il faut noter que *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*. 
 
 Structure du compte commercial (valable pour un client ou une boutique)
 ```
