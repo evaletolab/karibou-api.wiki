@@ -60,7 +60,7 @@ Le format de la facture est modifié
 (1) il vous reste encore 123.45 CHF sur votre compte privé, 
     vous pouvez alimenter votre compte avec un nouveau virement bancaire
 (2) les frais de transaction sont diminué mais existe encore cliqué ici 
-    pour voir pourquoi
+    pour voir comment les frais de transaction sont calculés
 ```
 
 >Nous avons décidé d'utiliser la transaction visa/mastercard (donc impliquant les frais de transaction)  même si tout était payé par virement bancaire, parce que:
@@ -69,4 +69,3 @@ Le format de la facture est modifié
 * lors du paiement il n'y a peut être pas assez d'argent sur le compte client, la carte de crédit paiera la différence et on garanti que le solde n'est jamais négatif
 * le fait d'utiliser visa/mastercard dans tous les cas nous permet d'ajouter d'autres système comme les bitcoin, les giftcards, les coupons,  qui n'ont pas la possibilité de fonctionner en 2-steps paiement (1 authorization, 2-capture)
 * les frais sont minimum 0.30 + 2.9% du delta, on peut dire qu'avec 0.60 CHF on couvre tjrs les frais
-
