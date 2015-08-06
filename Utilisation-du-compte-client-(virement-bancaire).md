@@ -34,9 +34,8 @@ Le crédit de ```account_amount``` est réalisé par :
 * le refund d'une commande qui a utilisé un montant provenant de ```account_amount```
 * le retour d'une consigne
 * le virement bancaire
+Ceci implique que dans la commande, on ajoute aux données de paiement une valeur de ```account_amount``` 
 
-
-Dans la commande, on ajoute aux données de paiement le champ ```account_amount```
 ## L'implémentation dans le flow de paiement
 ### les api concernées par le calcul du montant
  * order.getTotalPrice() ```// sum(item.valid)+shipping+gateway+(provisioning||0)```
