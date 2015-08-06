@@ -42,7 +42,7 @@ On souhaite étendre ces api pour prendre en compte:
 
 Le format de la facture est modifié
 ```
-* 1x Jambon persillé (~150gr) 7.50 CHF 
+* ...
 * 1x Lune Rousse 2012 (sec) (5dl) 8.90 CHF 
 * 1x Confiture de fraises (500gr) 9.00 CHF 
 * 1x Spaghettine (500gr) 7.90 CHF 
@@ -50,13 +50,20 @@ Le format de la facture est modifié
 * Sous total  78.00 CHF
 * Frais de livraison 10 CHF
 * ------------------
-* Total à payer 90.55 CHF
-* Avoir sur mon compte 124.55 CHF 
+* Total facturé 90.55 CHF
+* Paiement par virement bancaire(1)  90.55 CHF 
+* Frais de transaction 0.65% (2) 0.60 CHF
 * ------------------
-* Total 0 CHF
-* Frais de transaction 0.30 CHF
-* ------------------
-* Montant total 90.85 CHF
+* Montant total 91.15 CHF
 *
-*
+
+(1) il vous reste encore 123.45 CHF sur votre compte privé, vous pouvez alimenter votre compte avec un nouveau virement bancaire
+(2) les frais de transaction sont diminué mais existe encore cliqué ici pour voir pourquoi
 ```
+
+
+le montant de la facture est provisoire jusqu'à la livraison
+j'ai décidé (à valider avec vous!!) que les frais de transaction existait même si tout était payé par virement bancaire, parce que:
+le fait d'enregistrer une carte est une sécurité pour nous, seul un vrai client peut le faire
+lors du paiement il n'y a peut être pas assez d'argent sur le compte client, la carte de crédit paiera la différence et on garanti que le solde n'est jamais négatif
+les frais sont minimum 0.30 + 2.9% du delta, on peut dire qu'avec 0.60 CHF on couvre tjrs les frais
