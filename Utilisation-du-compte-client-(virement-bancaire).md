@@ -3,10 +3,10 @@ Première motivation; Implémenter une solution de compte client avec le paiemen
 Autre motivation; Le compte commercial pour la boutique est aussi important pour des raisons juridiques évidentes (le commerçant doit pouvoir en tout temps connaître l'état de son compte commercial ainsi que les derniers transferts sur compte bancaire). 
 * le provisionnement n'est valable que pour le compte client
 * le provisionnement peut être effectué par virement bancaire et par BTC
-* les montant du compte commercial sont toujours en CHF
+* les montants du compte commercial sont toujours en CHF
 * lors du paiement d'une commande, le provisionnement est couplé à la carte bancaire. Ceci dans le but:
- * assurer une sécurité dans le compte client
- * assurer qu'il y est assez d'argent pour le two-step-payment
+ * assurer une sécurité/légitimité au compte client
+ * assurer qu'il y a assez d'argent pour le two-step-payment
 * Il faut noter que *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*. 
 
 Structure du compte commercial (valable pour un client ou une boutique)
