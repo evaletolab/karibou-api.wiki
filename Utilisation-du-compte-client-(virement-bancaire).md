@@ -69,3 +69,19 @@ Le format de la facture est modifié
 * lors du paiement il n'y a peut être pas assez d'argent sur le compte client, la carte de crédit paiera la différence et on garanti que le solde n'est jamais négatif
 * le fait d'utiliser visa/mastercard dans tous les cas nous permet d'ajouter d'autres système comme les bitcoin, les giftcards, les coupons,  qui n'ont pas la possibilité de fonctionner en 2-steps paiement (1 authorization, 2-capture)
 * les frais sont minimum 0.30 + 2.9% du delta, on peut dire qu'avec 0.60 CHF on couvre tjrs les frais
+
+
+L'implémentation doit respecter le flow de paiement suivant:
+![payment process](http://g.gravizo.com/g?
+  digraph G {
+    size="10,10";
+    create;
+    create -> reserved [weight=8, label="auth"];
+    create -> failure [label="voided",color="black"];
+    reserved -> failure [label="voided",color="black"]
+    reserved -> partial [label="auth"];
+    partial -> fulfilled [label="paid"];
+    fulfilled -> failure [label="refund", color="red"];
+    fulfilled -> fulfilled [label="partial_refund", color="red"];
+  }
+)
