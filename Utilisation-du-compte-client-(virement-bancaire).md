@@ -45,7 +45,7 @@ Ceci implique que dans la commande, on ajoute aux données de paiement une valeu
 
 On souhaite étendre ces api pour prendre en compte:
 * **la valeur utilisé dans le compte client**
-* **la valeur des code promo/cadeau**
+* **la valeur des codes promo/cadeau**
 
 
 #### Le format de la facture lorsque que le solde du compte client est suffisant
@@ -89,12 +89,13 @@ On souhaite étendre ces api pour prendre en compte:
 * ------------------
 * Montant total 92.10 CHF
 *
-
-(1) il vous reste encore 0.0 CHF sur votre compte privé, 
-    vous pouvez alimenter votre compte avec un nouveau virement bancaire
-(2) les frais de transaction sont diminué mais existe encore cliqué ici 
-    pour voir comment les frais de transaction sont calculés
 ```
+
+#### Concernant les frais de transaction
+Les frais de transaction se découpent de la manière suivante :
+
+1. ils correspondent aux frais de votre carte de crédit dans le cas où celle-ci couvre un solde insuffisant de votre compte client ou prend en charge une augmentation de la facture liée aux produits à la coupe.
+2. ils correspondent à des frais administratifs minimes liés à la gestion des paiements en lien avec votre compte client.
 
 
 >Nous avons décidé d'utiliser la transaction visa/mastercard (donc impliquant les frais de transaction)  même si tout était payé par virement bancaire, parce que:
