@@ -48,7 +48,7 @@ On souhaite étendre ces api pour prendre en compte:
 * **la valeur des code promo/cadeau**
 
 
-Le format de la facture est modifié
+#### Le format de la facture lorsque que le solde du compte client est suffisant
 ```
 * ...
 * 1x Lune Rousse 2012 (sec) (5dl) 8.90 CHF 
@@ -70,6 +70,32 @@ Le format de la facture est modifié
 (2) les frais de transaction sont diminué mais existe encore cliqué ici 
     pour voir comment les frais de transaction sont calculés
 ```
+
+#### Le format de la facture lorsque que le solde du compte client est _insuffisant_
+```
+* ...
+* 1x Lune Rousse 2012 (sec) (5dl) 8.90 CHF 
+* 1x Confiture de fraises (500gr) 9.00 CHF 
+* 1x Spaghettine (500gr) 7.90 CHF 
+* ------------------
+* Sous total  78.00 CHF
+* Frais de livraison 10 CHF
+* ------------------
+* Total facturé 90.55 CHF
+* Paiement par virement bancaire(1)  40.00 CHF 
+* ------------------
+* Total pour mastercard 50.55 CHF
+* Frais de transaction (2) 1.55 CHF
+* ------------------
+* Montant total 92.10 CHF
+*
+
+(1) il vous reste encore 0.0 CHF sur votre compte privé, 
+    vous pouvez alimenter votre compte avec un nouveau virement bancaire
+(2) les frais de transaction sont diminué mais existe encore cliqué ici 
+    pour voir comment les frais de transaction sont calculés
+```
+
 
 >Nous avons décidé d'utiliser la transaction visa/mastercard (donc impliquant les frais de transaction)  même si tout était payé par virement bancaire, parce que:
 * le montant de la facture est provisoire jusqu'à la livraison, le montant final peut être supérieur la valeur prévue initialement (visa/mc nous permet de garantir ce paiement)
