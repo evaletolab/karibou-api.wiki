@@ -70,9 +70,11 @@ Le système de coupon est vaste et comprend beaucoup de variation dans son appli
 Le prix de la livraison est variable en fonction de plusieurs critères. Il s'agit pour nous d'assumer une partie du coût de la livraison pour améliorer notre service. 
 * code [#17](../issues/17)
 * A partir d'un montant, nous pouvons offrir une réduction sur la livraison
- * à partir de 145.- elle coûte 5.-
- * à partir de 180.- elle coûte 2.-
+ * à partir de 145.- elle coûte **X% de moins**
+ * à partir de 180.- elle coûte **Y% de moins**
  * la fonction qui permet d'obtenir ces seuils est évidemment lié à notre business modèle.
+* La livraison canton coûte plus cher. En effet, le volume de livraison ne permet pas de financer un circuit en dehors de la ville (zone hyper centre)
+ * selon le numéro postal, un tarif est attribué.
 
 
 **Aussi,** nous ne pouvons pas livrer à vélo certaines communes du canton. Pour améliorer notre offre, on pourrait appliquer un système de commande groupée qui mutualiserait la livraison en voiture. 
