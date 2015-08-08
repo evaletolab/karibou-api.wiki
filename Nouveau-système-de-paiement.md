@@ -73,7 +73,7 @@ Le prix de la livraison est variable en fonction de plusieurs critères. Il s'ag
  * à partir de 145.- elle coûte **X% de moins**
  * à partir de 180.- elle coûte **Y% de moins**
  * la fonction qui permet d'obtenir ces seuils est évidemment lié à notre business modèle.
-* La livraison canton coûte plus cher. En effet, le volume de livraison ne permet pas de financer un circuit en dehors de la ville (zone hyper centre)
+* La livraison canton coûte plus chère. En effet, le volume de livraison ne permet pas de financer un circuit en dehors de la ville (zone hyper centre)
  * selon le numéro postal, un tarif est attribué.
 
 
