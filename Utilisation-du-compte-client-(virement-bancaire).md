@@ -120,3 +120,8 @@ L'implémentation doit respecter le flow de paiement suivant:
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
 )
+
+## Transfert d'argent
+
+* générer numéro de référence pour BVR (000+UID+MOD10)
+* utiliser le relevé de compte quotidiens au format ISO200022 (XML CAMT.054)  
