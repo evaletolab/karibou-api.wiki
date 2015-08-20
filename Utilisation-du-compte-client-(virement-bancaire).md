@@ -125,3 +125,4 @@ L'implémentation doit respecter le flow de paiement suivant:
 
 * générer numéro de référence pour BVR (000+UID+MOD10)
 * utiliser le relevé de compte quotidiens au format ISO200022 (XML CAMT.054)  
+* utilisation du bitcoin https://www.blocktrail.com/api/docs/lang/nodejs#creating_wallets
