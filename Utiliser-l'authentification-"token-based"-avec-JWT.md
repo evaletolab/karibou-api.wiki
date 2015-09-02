@@ -1,7 +1,8 @@
 # Objectif
-Pour l'instant nous utilisons le système de session par cookie. Ce système a quelques limite avec une application indépendante de son API. C'est que le cookie, pour être accepté avec un appel AJAX, doit être du même domaine ou sous-domaine que la source (la page principale). Lorsqu'on souhaite avoir deux applications différentes qui utilisent la même API, on atteint la limite du cookie, exemple:
+Pour l'instant nous utilisons le système de session par cookie. Ce système a des limites dans une architecture UI et API découplé. Le cookie, pour être accepté avec un appel AJAX, doit être du même domaine ou sous-domaine que la source (la page principale). Lorsqu'on souhaite avoir deux applications différentes qui utilisent la même API, on atteint la limite du cookie, exemple:
 * Page(1) karibou.ch  => API api.karibou.ch
 * Page(2) test.karibou.ch => API api.test.karibou.ch
+Ceci rend difficile voir impossible le SSO (Single Sign On). Une solution simple est de travailler avec un [token JWT, cf exemple](https://github.com/auth0/angular-token-auth/blob/master/auth.server.js) 
 
 >Avec cet exemple, le cookie créer par Page(1) peut ne pas être accepté par Page(2) [les mesures de sécurités sont différentes selon le navigateur].
 
