@@ -9,6 +9,8 @@ Ce document décrit la liste des besoins à développer concernant l'extension d
     reserved -> failure [label="voided",color="black"]
     reserved -> partial [label="auth"];
     partial -> fulfilled [label="paid"];
+    partial -> fulfilled [label="invoice"];
+    fulfilled -> fulfilled [label="paid"];
     fulfilled -> failure [label="refund", color="red"];
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
