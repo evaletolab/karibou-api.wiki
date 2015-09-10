@@ -2,15 +2,15 @@
 Ce document décrit la liste des besoins à développer concernant l'extension du système de paiement et de son fonctionnement avec les boutiques. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement pour une commande. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique. Chaque changement d'état déclenche un événement propre.  
 ![payment process](http://g.gravizo.com/g?
   digraph G {
-    size="10,10";
+    size="40,40";
     create;
     create -> reserved [weight=8, label="auth"];
     create -> failure [label="voided",color="black"];
     reserved -> failure [label="voided",color="black"]
     reserved -> partial [label="auth"];
     partial -> fulfilled [label="paid"];
-    partial -> fulfilled [label="invoice"];
-    fulfilled -> fulfilled [label="paid"];
+    partial -> fulfilled [weight=-1,color="blue",label="invoice"];
+    fulfilled -> fulfilled [weight=-1,color="blue",label="paid"];
     fulfilled -> failure [label="refund", color="red"];
     fulfilled -> fulfilled [label="partial_refund", color="red"];
   }
