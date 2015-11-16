@@ -1,2 +1,2 @@
 # Un « hub » alimentaire sur le web
-On retrouve sur les pages de ce wiki, des idées, des hypothèses, des concrétisations et spécifications. Il n'y a pas de structure prédéfinit, les pages se suivent dans le temps. 
+On retrouve sur les pages de ce wiki, des idées, des hypothèses, des concrétisations et spécifications. Il n'y a pas de structure prédéfini, les pages se suivent dans le temps. 
