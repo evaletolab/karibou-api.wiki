@@ -41,21 +41,18 @@ Implémenter une solution de paiement par virement bancaire pour éviter les fra
  * oui il le doit! 
 * *cette fonctionnalité pourrait être incompatible avec [connect marketplace](https://stripe.com/connect) de stripe*
 
-> Le virement bancaire est maintenant lié au développement du compte commercial pour le client et le vendeur. Il est considéré comme un wallet, on peut lire quelques détails [ici](1.1---Cération-du-compte-commercial)
+> Le virement bancaire est maintenant lié au développement du compte commercial pour le client et le vendeur. Il est considéré comme un wallet, on peut lire quelques détails [ici](1.1---Création-du-compte-commercial)
 
 ## 1.1 Utilisation d'un compte bitcoin (A)
 Une manière d'utiliser le virement bancaire est le passage à la crypto-monnaie Bitcoin. En effet il est très facile de provisionner le compte client en CHF par une transaction en BTC. 
-* avec la conversion en directe en CHF, il n'y a pas la question du wallet à stocker.
-* les transactions sont-elles en $ ($ pour stripe, CHF pour coinbase)
+* quel système utiliser pour effectuer des transactions BTC. *En effet le problème principale du bitcoin reste de savoir ou l'on peut les stocker!*
 * la fluctuation du cours est-elle trop risquée pour l'utilisateur?
  * depuis [2015 le BTC est stable](http://bitcointicker.co/), et s'il «résiste» à la pression générale, il a de bonne chance d'être sous évalué.
 * comment calculer le montant d'une facture en fonction du cours actuel?
-Le bitcoin implique beaucoup de questions, mais son efficacité est indiscutable, il faut absolument en parler avec les experts BTC de Genève/Lausanne.
+Le bitcoin implique beaucoup de questions, mais son efficacité est indiscutable, il faut absolument le développer pour karibou.
 
-## 1.2 Utilisation d'un compte bitcoin (B)
-Le bitcoin peut être utilisé simplement comme un mode de paiement supplémentaire, il remplacerait dans ce cas les cartes bancaires traditionnelles
 
-# 2. Coupon réduction
+# 2. Coupon réduction, hypothèses
 Le système de coupon est vaste et comprend beaucoup de variation dans son application. Il faudra choisir par quelle partie il faudra commencer. Un panorama des possibilités:
 * un coupon concerne une réduction en pourcentage, un montant ou une fonctionnalité, ex:
  * 10%, 10CHF, ou livraison gratuite
@@ -84,7 +81,7 @@ Le prix de la livraison est variable en fonction de plusieurs critères. Il s'ag
 * si 10 personnes passent une commande la livraison ne coûterais que 5.- [ 50% moins cher ]
 * on peut cumuler cette solution avec le principe premier, à partir de 145.- la livraison est encore diminuée de 50% (**si** 5.- **alors** 2.5)
 
-# 4. Gérer les consignes par boutique
+# 4. Gérer les consignes par boutique, hypothèses
 Dans un souci écologique, nous voulons réutiliser un maximum d’emballage. Afin d'éviter un gaspillage nous vous recommandons de nettoyer les bouteilles, sacs et autres emballages et ensuite les remettre dans le sac que vous rendrez au coursier à vélo. **Votre sac doit indiquer clairement votre nom/prénom pour être géré par le système**. Le «processus» est décrit de la manière suivante:
 
 TODO (en ébauche, c'est encore a développer)
@@ -119,3 +116,6 @@ la solution la plus simple est la suivante:
 # 6. Gérer la commission par boutique [DONE]
 Notre «business modèle» s'adapte a la réalité économique d'une boutique. Le % de commission pour Karibou doit aussi être attaché à celle-ci. Pour l'instant ce % de commission est commun à tous le monde, c'est une solution simple et adaptée au démarrage du projet.
 * code [#18](../issues/18)
+
+> Le virement bancaire est maintenant lié au développement du compte commercial pour le client et le vendeur. Il est considéré comme un wallet, on peut lire quelques détails [ici](1.1---Création-du-compte-commercial)
+
