@@ -9,3 +9,5 @@
  * http://pootle.translatehouse.org/ (GPL)
  * https://www.transifex.com/ (très bien mais payant)
  * https://localise.biz/free/poeditor
+
+* Ghost workflow, https://github.com/TryGhost/Ghost/issues/5345
