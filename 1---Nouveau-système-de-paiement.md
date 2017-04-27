@@ -1,21 +1,7 @@
 
 Ce document décrit la liste des besoins à développer concernant l'extension du système de paiement et de son fonctionnement avec les boutiques. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement pour une commande. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique. Chaque changement d'état déclenche un événement propre.  
 
-![payment process](http://g.gravizo.com/g?
-  digraph G {
-    size="40,40";
-    create;
-    create -> reserved [weight=8, label="auth"];
-    create -> failure [label="voided",color="black"];
-    reserved -> failure [label="voided",color="black"]
-    reserved -> partial [label="auth"];
-    partial -> fulfilled [label="paid"];
-    partial -> fulfilled [weight=-1,color="blue",label="invoice"];
-    fulfilled -> fulfilled [weight=-1,color="blue",label="paid"];
-    fulfilled -> failure [label="refund", color="red"];
-    fulfilled -> fulfilled [label="partial_refund", color="red"];
-  }
-)
+![payment](http://gravizo.com/svg?digraph%20G%20{%20%20%20%20size=%2240,40%22;%20%20%20%20create;%20%20%20%20create%20-%3E%20reserved%20[weight=8,%20label=%22auth%22];%20%20%20%20create%20-%3E%20failure%20[label=%22voided%22,color=%22black%22];%20%20%20%20reserved%20-%3E%20failure%20[label=%22voided%22,color=%22black%22]%20%20%20%20reserved%20-%3E%20partial%20[label=%22auth%22];%20%20%20%20partial%20-%3E%20fulfilled%20[label=%22paid%22];%20%20%20%20partial%20-%3E%20fulfilled%20[weight=-1,color=%22blue%22,label=%22invoice%22];%20%20%20%20fulfilled%20-%3E%20fulfilled%20[weight=-1,color=%22blue%22,label=%22paid%22];%20%20%20%20fulfilled%20-%3E%20failure%20[label=%22refund%22,%20color=%22red%22];%20%20%20%20fulfilled%20-%3E%20fulfilled%20[label=%22partial_refund%22,%20color=%22red%22];%20%20})
 
 Un aperçu des données de paiement 
 ```
