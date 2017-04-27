@@ -1,5 +1,6 @@
 
 Ce document décrit la liste des besoins à développer concernant l'extension du système de paiement et de son fonctionnement avec les boutiques. Le graphique ci-dessous décrit le «flow» simplifié du processus de paiement pour une commande. Chaque ajout de fonctionnalité de paiement doit répondre à ce processus générique. Chaque changement d'état déclenche un événement propre.  
+
 ![payment process](http://g.gravizo.com/g?
   digraph G {
     size="40,40";
